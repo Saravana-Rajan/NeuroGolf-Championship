@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+build/onnx/
+build/best_onnx/
+build/submission.zip
+build/unsolved_tasks.json
+*.tmp
+.DS_Store
